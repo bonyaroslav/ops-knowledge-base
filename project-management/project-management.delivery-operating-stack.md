@@ -285,8 +285,6 @@ Always send:
 * **Estimate:** attack unknowns, dependencies, migrations, permissions, rollback, monitoring, data quality
 * **Stakeholders:** one accountable decision-maker, deadline in writing, escalate on time, log acceptance
 
-This is the most defensible daily checklist I’d use for an EM / architect-right-hand role in a compliance-heavy Azure/.NET/Angular product.
-
 [1]: https://www.pmi.org/learning/library/project-risk-management-success-tool-6078 "Project risk management--another success-boosting tool in a PM's toolkit"
 [2]: https://learn.microsoft.com/en-us/azure/well-architected/pillars "Microsoft Azure Well-Architected Framework - Microsoft Azure Well-Architected Framework | Microsoft Learn"
 [3]: https://www.pmi.org/learning/library/best-practices-managing-people-quality-management-7012 "Roles, responsibilities, and resources"
